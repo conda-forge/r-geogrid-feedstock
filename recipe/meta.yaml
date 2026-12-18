@@ -3,7 +3,7 @@
 
 package:
   name: r-geogrid
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 137ad9a43c763b14bc84ad2b7f6c554641a5156cd999be6bd52b4172adf857af
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
